@@ -1,0 +1,8 @@
+[
+  "--install` from a sites folder (dev, test, sandboxes, demos): the app is Nuxt's official",
+  ".ddev.site. The app's source is in",
+  "` sets up webship-js with the step pack @webship-js/vue-steps on such an app: its steps",
+  "`bash cmd-tools-testing.sh",
+  "`bash cmd-vue-project.sh",
+  "and served by Nuxt's own server at https://"
+]
